@@ -1,0 +1,23 @@
+{
+  "tareas": [
+    {
+      "id": "1",
+      "titulo": "Aprender React",
+      "descripcion": "Estudiar hooks y context API",
+      "completada": false
+    },
+    {
+      "id": "2",
+      "titulo": "Hacer ejercicio",
+      "descripcion": "30 minutos de cardio",
+      "completada": false
+    },
+    {
+      "titulo": "Estudiar SCRUM",
+      "descripcion": "Estudiar SCRUM para examen",
+      "completada": false,
+      "id": "OKOgBBlvF6c"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
